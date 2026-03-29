@@ -1,0 +1,16 @@
+/*import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        System.out.println("perpendicular");
+        int perp = scanner.nextInt();
+        System.out.println("enter the base");
+        int base = scanner.nextInt();
+        int a = perp * perp + base * base;
+
+        double z = Math.sqrt(a);
+        System.out.println(z);
+
+    }
+}
